@@ -3,7 +3,7 @@
     "version":  "3.5.2.1",
     "channel":  "stable",
     "description":  "Maintenance release on Aspia 3.5.2 with Quick Support and CLI fixes.",
-    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.5.2.1",
+    "path":  "https://alexandrkut.github.io/nespia-updates/packages/3.5.2.1",
     "packages":  {
                      "client":  {
                                     "windows":  {

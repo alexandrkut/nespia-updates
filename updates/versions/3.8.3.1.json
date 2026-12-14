@@ -3,7 +3,7 @@
     "version":  "3.8.3.1",
     "channel":  "stable",
     "description":  "Aspia 3.8.3 based release with the Nespia branding, nespia package names, alias executables and the update transport of 3.8.3.",
-    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.8.3.1",
+    "path":  "https://alexandrkut.github.io/nespia-updates/packages/3.8.3.1",
     "packages":  {
                      "client":  {
                                     "android":  {

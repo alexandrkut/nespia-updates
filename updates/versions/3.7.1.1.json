@@ -3,7 +3,7 @@
     "version":  "3.7.1.1",
     "channel":  "stable",
     "description":  "Port to Aspia 3.7.1: post-quantum handshake, workspace administration, hybrid update signatures, router and relay configuration auto-fill.",
-    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.7.1.1",
+    "path":  "https://alexandrkut.github.io/nespia-updates/packages/3.7.1.1",
     "packages":  {
                      "client":  {
                                     "windows":  {

@@ -3,7 +3,7 @@
     "version":  "3.3.5.5",
     "channel":  "stable",
     "description":  "Apply-on-OK space editing, Shift to move a host between spaces, a pick dialog for bulk user removal, online host counts, the mod logo in the installers, and the suppression of the connection notice that works now.",
-    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.3.5.5",
+    "path":  "https://alexandrkut.github.io/nespia-updates/packages/3.3.5.5",
     "packages":  {
                      "client":  {
                                     "windows":  {

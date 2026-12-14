@@ -3,7 +3,7 @@
     "version":  "3.6.1.1",
     "channel":  "stable",
     "description":  "Port to Aspia 3.6.1: router-side host sorting, profiles tab, reworked keyboard input, Zenbleed diagnostic.",
-    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.6.1.1",
+    "path":  "https://alexandrkut.github.io/nespia-updates/packages/3.6.1.1",
     "packages":  {
                      "client":  {
                                     "windows":  {

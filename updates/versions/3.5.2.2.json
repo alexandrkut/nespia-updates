@@ -3,7 +3,7 @@
     "version":  "3.5.2.2",
     "channel":  "stable",
     "description":  "Update server presets: main server, GitHub Pages mirror and a custom server; the original Aspia server remains a separate button.",
-    "path":  "https://alexandrkut.github.io/aspia-mod-updates/packages/3.5.2.2",
+    "path":  "https://alexandrkut.github.io/nespia-updates/packages/3.5.2.2",
     "packages":  {
                      "client":  {
                                     "windows":  {
