@@ -4,9 +4,9 @@
 
 **Сервер обновлений:**
 
-
+```text
 https://nespia.org/updates
-
+```
 или
 ```text
 https://alexandrkut.github.io/nespia-updates/updates
