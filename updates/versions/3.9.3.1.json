@@ -1,0 +1,80 @@
+{
+    "format":  1,
+    "version":  "3.9.3.1",
+    "channel":  "stable",
+    "description":  "Port to Aspia 3.9.3: host profiles with inheritance management, the new relay package, and host compatibility by major version.",
+    "path":  "https://alexandrkut.github.io/nespia-updates/packages/3.9.3.1",
+    "packages":  {
+                     "client":  {
+                                    "android":  {
+                                                    "arm64":  [
+                                                                  {
+                                                                      "format":  "apk",
+                                                                      "file":  "nespia-client-3.9.3.1-android-arm64.apk",
+                                                                      "sha256":  "7be1c91e7cf59420adb5fcc10e51416b41276940b8bbcd45ce02a8c079121c13"
+                                                                  }
+                                                              ]
+                                                },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "nespia-client-3.9.3.1-x86_64.msi",
+                                                                       "sha256":  "39f1b40df50ba043d4cafe4b064801af44e87728c706ec4288ed2192d7f8f2f9"
+                                                                   }
+                                                               ]
+                                                }
+                                },
+                     "host":  {
+                                  "windows":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "msi",
+                                                                     "file":  "nespia-host-3.9.3.1-x86_64.msi",
+                                                                     "sha256":  "d08d63e70ccfe551a2767b6ed855acc4f7807e04622956ad5af9d2995f765a04"
+                                                                 }
+                                                             ]
+                                              }
+                              },
+                     "relay":  {
+                                   "linux":  {
+                                                 "x86_64":  [
+                                                                {
+                                                                    "format":  "deb",
+                                                                    "file":  "nespia-relay-3.9.3.1-x86_64.deb",
+                                                                    "sha256":  "2940b096cc821c31289ec324e6d116cd53e9b413bafe2a88f465646511344315"
+                                                                }
+                                                            ]
+                                             },
+                                   "windows":  {
+                                                   "x86_64":  [
+                                                                  {
+                                                                      "format":  "msi",
+                                                                      "file":  "nespia-relay-3.9.3.1-x86_64.msi",
+                                                                      "sha256":  "80ac50872e6d99b549afc62ce3fb22be2efd9be8ba54a87261e244b3ba9c658c"
+                                                                  }
+                                                              ]
+                                               }
+                               },
+                     "router":  {
+                                    "linux":  {
+                                                  "x86_64":  [
+                                                                 {
+                                                                     "format":  "deb",
+                                                                     "file":  "nespia-router-3.9.3.1-x86_64.deb",
+                                                                     "sha256":  "5d2ef9baa0c7c78bc5341603557600d190d602b26d146e1a6663ab00fd9d621b"
+                                                                 }
+                                                             ]
+                                              },
+                                    "windows":  {
+                                                    "x86_64":  [
+                                                                   {
+                                                                       "format":  "msi",
+                                                                       "file":  "nespia-router-3.9.3.1-x86_64.msi",
+                                                                       "sha256":  "84e51dae698eb7bd6ebd07e2dd35efeee491a1660b57c4c9ebf9b6c216f7d444"
+                                                                   }
+                                                               ]
+                                                }
+                                }
+                 }
+}
